@@ -144,5 +144,4 @@ class MainActivity : Activity(), TextToSpeech.OnInitListener {
         super.onDestroy()
     }
 }
-EOFcd ~/SWEETY-AI
 
